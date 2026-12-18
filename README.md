@@ -83,10 +83,16 @@ Discovering how technology works and how it can solve real problems.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Meril06&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" />
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=Meril06&theme=midnight-purple&hide_border=true" />
+<img src="https://raw.githubusercontent.com/Meril06/Meril06/output/snake.svg" alt="Contribution snake" width="100%" />
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Meril06&layout=compact&theme=midnight-purple&hide_border=true" />
+<br/><br/>
+
+<img width="49%" src="./profile-summary-card-output/synthwave/3-stats.svg" />
+<img width="49%" src="./profile-summary-card-output/synthwave/2-most-commit-language.svg" />
+<img width="49%" src="./profile-summary-card-output/synthwave/1-repos-per-language.svg" />
+<img width="49%" src="./profile-summary-card-output/synthwave/4-productive-time.svg" />
+
+<img width="100%" src="./profile-summary-card-output/synthwave/0-profile-details.svg" />
 
 </div>
 
