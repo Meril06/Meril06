@@ -1,25 +1,59 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:100c20,50:40216d,100:9b70df&height=180&section=header&text=Meril%20Joby&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Designer%20at%20heart%20%E2%80%A2%20Developer%20in%20progress&descAlignY=68&descSize=16" alt="Meril Joby - Designer at heart, developer in progress" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:100c20,50:40216d,100:9b70df&height=280&section=header&text=MERIL'S%20DIGITAL%20UNIVERSE&fontSize=34&animation=twinkling&stroke=c7a7ff&strokeWidth=1&fontColor=ffffff&fontAlignY=44&desc=Designer%20at%20heart%20%E2%80%A2%20Developer%20in%20progress&descAlignY=62&descSize=16" alt="Meril's Digital Universe - Designer at heart, developer in progress" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=C7A7FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Meril+%F0%9F%91%8B;Exploring+UI%2FUX+%26+Digital+Design;Building+with+the+web;Growing+one+step+at+a+time+%E2%9C%A8" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=C7A7FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Meril+%F0%9F%91%8B;A+creative+mind+with+many+interests;Exploring+UI%2FUX+%26+Digital+Design;Discovering+Cybersecurity+%26+Blockchain;Learning+AI%2FML+%26+Web+Development;Growing+one+step+at+a+time+%E2%9C%A8" alt="Typing animation" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-9b70df?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meril-joby-3887b0315)
-[![Email](https://img.shields.io/badge/Email-c084fc?style=flat-square&logo=gmail&logoColor=white)](mailto:mariameriljo@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-9b70df?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meril-joby-3887b0315)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-c084fc?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariameriljo@gmail.com)
 
 </div>
 
-## ✦ About me
+## ✦ About myself
 
-A multipassionate human figuring things out, one curiosity at a time. I love design, enjoy exploring technology, and don't believe I have to choose just one passion.
+Hey, I'm **Meril**! 💜
 
-| Focus | What I'm up to |
-| :--- | :--- |
-| 🎨 **UI/UX & design** | Turning ideas into visuals and meaningful experiences |
-| 💻 **Web development** | Building projects and learning as I go |
-| 🔐 **Cybersecurity** | Exploring digital security |
-| ⛓️ **Blockchain** | Curious about Web3 |
-| 🤖 **AI/ML** | Discovering intelligent systems |
+A multipassionate human figuring things out, one curiosity at a time.
+
+I love design, enjoy exploring technology, and believe I don't have to choose just one thing to be passionate about. I'm still learning, experimenting, making mistakes, and discovering what I'm capable of.
+
+- 🎨 Design-minded, with a growing interest in UI/UX
+- 🔐 Exploring cybersecurity and digital security
+- ⛓️ Curious about blockchain and Web3
+- 🤖 Discovering AI/ML and intelligent systems
+- 💻 Exploring web development and building projects
+- 🌱 Growing as a beginner, one step at a time
+
+> *One mind. Many interests. Endless possibilities.*
+
+## ✦ My worlds of curiosity
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 The creative universe
+
+![UI UX](https://img.shields.io/badge/UI%2FUX-Design-ff8fab?style=flat-square)
+![Design](https://img.shields.io/badge/Visual-Creativity-c084fc?style=flat-square)
+
+Exploring how ideas become visuals, interfaces, and meaningful user experiences.
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 The tech universe
+
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Exploring-7ee787?style=flat-square)
+![Blockchain](https://img.shields.io/badge/Blockchain-Learning-79c0ff?style=flat-square)
+![AI ML](https://img.shields.io/badge/AI%2FML-Curious-d2a8ff?style=flat-square)
+![Web Dev](https://img.shields.io/badge/Web_Dev-Building-ffa657?style=flat-square)
+
+Discovering how technology works and how it can solve real problems.
+
+</td>
+</tr>
+</table>
 
 ## ✦ Toolkit
 
@@ -34,7 +68,11 @@ A multipassionate human figuring things out, one curiosity at a time. I love des
 </tr>
 <tr>
 <td align="right"><b>Design</b></td>
-<td><img src="https://skillicons.dev/icons?i=figma,ps" alt="Figma, Photoshop" /><br/><sub>Adobe • Canva • Krita • Clip Studio Paint</sub></td>
+<td><img src="https://skillicons.dev/icons?i=figma,ps" alt="Figma, Photoshop" /><br/>
+<img src="https://img.shields.io/badge/Adobe-FF0000?style=flat-square&logo=adobe&logoColor=white" alt="Adobe" />
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
+<img src="https://img.shields.io/badge/Krita-203759?style=flat-square&logo=krita&logoColor=white" alt="Krita" />
+<img src="https://img.shields.io/badge/Clip_Studio_Paint-CFD3D3?style=flat-square&logo=clipstudiopaint&logoColor=black" alt="Clip Studio Paint" /></td>
 </tr>
 <tr>
 <td align="right"><b>Tools</b></td>
@@ -57,13 +95,17 @@ A multipassionate human figuring things out, one curiosity at a time. I love des
 
 </div>
 
----
+## ✦ A little reminder
 
 <div align="center">
 
-**🌱 Still learning. Still exploring. Still becoming.**
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="85%" alt="Random quote" />
+
+### 🌱 Still learning. Still exploring. Still becoming.
 
 *I may be a beginner, but my curiosity has no limits.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9b70df,50:40216d,100:100c20&height=110&section=footer" width="100%" alt="" />
 
 [![Visits](https://visitcount.itsvg.in/api?id=Meril06&icon=3&color=9)](https://visitcount.itsvg.in)
 
