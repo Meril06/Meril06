@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=blur&height=482&color=timeGradient&section=header&reversal=true&text=MERIL JOBY&textBg=false&fontSize=40&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Designer%20at%20heart%20%E2%80%A2%20Developer%20in%20progress&descSize=20&descAlign=50&descAlignY=60" alt="Meril's Digital Universe - Designer at heart, developer in progress" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=blur&height=482&color=timeGradient&section=header&reversal=true&text=MERIL%20JOBY&textBg=false&fontSize=40&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&desc=Dev%20in%20progress&descSize=20&descAlign=50&descAlignY=60" alt="Meril Joby - Dev in progress" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=C7A7FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Meril+%F0%9F%91%8B;A+creative+mind+with+many+interests;Exploring+UI%2FUX+%26+Digital+Design;Discovering+Cybersecurity+%26+Blockchain;Learning+AI%2FML+%26+Web+Development;Growing+one+step+at+a+time+%E2%9C%A8" alt="Typing animation" />
 
