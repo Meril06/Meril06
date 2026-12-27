@@ -107,6 +107,5 @@ Discovering how technology works and how it can solve real problems.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9b70df,50:40216d,100:100c20&height=110&section=footer" width="100%" alt="" />
 
-<img src="https://komarev.com/ghpvc/?username=Meril06&label=Profile+views&color=9b70df&style=for-the-badge" alt="Profile views" />
 
 </div>
